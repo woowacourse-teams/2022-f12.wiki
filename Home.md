@@ -3,8 +3,11 @@
 <p align="middle" >
   <img width="250px;" src="https://user-images.githubusercontent.com/66253212/177762276-97611988-7f8b-4dd0-8855-c139467b5304.png"/>
   <br><br>
-  <h3 align="middle">다른 개발자들은 어떤 장비를 사용하고 있을까요?</h3>
-  <h4 align="middle">프로필 기반으로 다른 개발자가 사용하는 개발 장비가 무엇인지 찾아보고, 다양한 개발 장비에 대해 리뷰를 남기고 평가할 수 있는 F12입니다.</h4>
+  <div align="middle">
+    <b>다른 개발자들은 어떤 장비를 사용하고 있을까요?</b><br>
+    프로필 기반으로 다른 개발자가 사용하는 개발 장비가 무엇인지 찾아보고, 다양한 개발 장비에 대해 리뷰를 남기고 평가할 수 있는 F12입니다.
+  </div>
+  <br>
 </p>
 
 <div align="center">
